@@ -13,7 +13,7 @@ export const site = {
   description:
     'Freelance developer building websites for small businesses, web apps, games and machine learning tools. See the work and get in touch.',
   // TODO: set this once the site has a real address, so link previews show the image.
-  url: '',
+  url: 'https://evie001.github.io/portfolio/',
 
   // When true, projects with `approved: false` are shown with a small label so you can
   // review them. Set to false before publishing: unapproved projects then disappear.
