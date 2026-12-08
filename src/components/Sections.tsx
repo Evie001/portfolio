@@ -9,7 +9,7 @@ export function Services() {
       <div className="wrap">
         <div className="sec-head">
           <h2 id="services-h">What you can hire me for</h2>
-          <p>Three kinds of work I’ve already done from start to finish. Each one is backed by a project you can look at.</p>
+          <p>Kinds of work I’ve already done from start to finish, each backed by a real project.</p>
         </div>
         <div className="services">
           {site.services.map((s) => {
